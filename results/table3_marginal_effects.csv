@@ -1,0 +1,5 @@
+Ethnic_Group,Marginal_Effect,Std_Error,t_statistic,p_value,CI_lower_95,CI_upper_95,Interpretation
+Pashtun (Reference),0.0389,0.0101,3.841,0.001,0.0191,0.0587,Significant positive effect of income on happiness
+Hazara,0.0416,0.0123,3.382,0.001,0.0175,0.0657,Slightly higher but not significantly different from Pashtun
+Tajik,0.0359,0.0100,3.590,0.000,0.0163,0.0555,Slightly lower but not significantly different from Pashtun
+Uzbek,0.0380,0.0134,2.836,0.005,0.0117,0.0643,Essentially identical to Pashtun

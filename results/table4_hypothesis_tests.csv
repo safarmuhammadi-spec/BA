@@ -1,0 +1,6 @@
+Hypothesis,Test_Statistic,p_value,Result,Interpretation
+H1: Income → Happiness (+),t = 3.841,0.001,✓ SUPPORTED,Income positively affects happiness (β=0.0389***)
+H2: Ethnic moderation (joint),F ~ 0.10,> 0.50,✗ NOT SUPPORTED,Interactions are jointly not significant
+H3a: Hazara weaker (–),t = 0.176,0.861,✗ NOT SUPPORTED,Interaction is positive and not significant
+H3b: Hazara stronger (+),t = 0.176,0.861,✗ NOT SUPPORTED,Interaction is trivially positive but not significant
+H4: Tajik intermediate,Comparison,—,✗ NOT APPLICABLE,No significant differences to order groups
